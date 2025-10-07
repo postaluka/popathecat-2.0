@@ -3,28 +3,23 @@ import { Play, Shuffle, SkipForward, Calendar, ChevronDown } from 'lucide-react'
 
 // Приклад структури відео (замініть на ваші реальні дані)
 const videoLibrary = {
-  2024: {
-    1: [
-      { id: 1, title: 'Зимова прогулянка', url: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4', date: '2024-01-15' },
-      { id: 2, title: 'Сніжний день', url: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4', date: '2024-01-20' }
-    ],
-    2: [
-      { id: 3, title: 'День народження', url: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4', date: '2024-02-14' }
-    ],
-    6: [
-      { id: 4, title: 'Літня подорож', url: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4', date: '2024-06-10' },
-      { id: 5, title: 'На пляжі', url: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4', date: '2024-06-15' }
-    ]
-  },
-  2023: {
+
+  2018: {
     3: [
-      { id: 6, title: 'Весняні квіти', url: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4', date: '2023-03-21' }
+      { id: 1, url: '/videos/2018/03/video.mp4', date: '2018-03-XX' },
+      { id: 2, url: '/videos/2018/03/video (2).mp4', date: '2018-03-XX' },
     ],
-    9: [
-      { id: 7, title: 'Осінній парк', url: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4', date: '2023-09-15' },
-      { id: 8, title: 'Збір врожаю', url: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/SubaruOutbackOnStreetAndDirt.mp4', date: '2023-09-20' }
-    ]
-  }
+  },
+
+  2019: {
+    2: [
+      { id: 1, url: '/videos/2019/02/IMG_9065.mov', date: '2019-02-XX' },
+    ],
+    4: [
+      { id: 1, url: '/videos/2019/04/IMG_4990.mov', date: '2019-04-XX' },
+    ],
+  },
+
 };
 
 const monthNames = {
